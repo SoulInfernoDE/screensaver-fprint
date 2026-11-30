@@ -1,4 +1,8 @@
-# screensaver-fprint
+<h1 align="center">screensaver-fprint</h1>
+
+<p align="center">
+  <img src="docs/logo.svg" width="128" alt="Logo von screensaver-fprint: ein gesperrter Bildschirm mit einem Fingerabdruck auf dem Schloss">
+</p>
 
 *[English](README.md) · **Deutsch***
 

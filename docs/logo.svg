@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Logo of screensaver-fprint: a locked screen whose padlock carries a fingerprint.
+  Original drawing. SPDX-License-Identifier: GPL-2.0-or-later
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>screensaver-fprint</title>
+  <defs>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b4a78"/>
+      <stop offset="1" stop-color="#1b2340"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd566"/>
+      <stop offset="1" stop-color="#f0a92b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Monitor: stand, frame, screen -->
+  <path d="M104 208h48l8 28H96z" fill="#7a849c"/>
+  <rect x="72" y="230" width="112" height="14" rx="7" fill="#98a2b8"/>
+  <rect x="8" y="12" width="240" height="200" rx="22" fill="#98a2b8"/>
+  <rect x="20" y="24" width="216" height="176" rx="12" fill="url(#screen)"/>
+
+  <!-- Padlock -->
+  <path d="M94 92V74a34 34 0 0 1 68 0v18" fill="none" stroke="#e6eaf3" stroke-width="14"/>
+  <rect x="72" y="88" width="112" height="100" rx="18" fill="url(#body)"/>
+
+  <!-- Fingerprint ridges -->
+  <g fill="none" stroke="#4a3410" stroke-width="6" stroke-linecap="round">
+    <path d="M94 150v-14a34 34 0 0 1 68 0v14"/>
+    <path d="M105 164v-27a23 23 0 0 1 46 0v27"/>
+    <path d="M116.500 172v-34a11.500 11.500 0 0 1 23 0v34"/>
+    <path d="M128 139v36"/>
+  </g>
+</svg>
