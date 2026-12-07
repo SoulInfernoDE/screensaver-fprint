@@ -4,7 +4,9 @@
   <img src="docs/logo.svg" width="128" alt="screensaver-fprint logo: a locked screen with a fingerprint on the padlock">
 </p>
 
-***English** · [Deutsch](README.de.md)*
+<p align="center">
+  <i><b>English</b> · <a href="README.de.md">Deutsch</a></i>
+</p>
 
 Fingerprint unlock for the Cinnamon lock screen that says what it is doing.
 

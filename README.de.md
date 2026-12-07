@@ -4,7 +4,9 @@
   <img src="docs/logo.svg" width="128" alt="Logo von screensaver-fprint: ein gesperrter Bildschirm mit einem Fingerabdruck auf dem Schloss">
 </p>
 
-*[English](README.md) · **Deutsch***
+<p align="center">
+  <i><a href="README.md">English</a> · <b>Deutsch</b></i>
+</p>
 
 Entsperren per Fingerabdruck am Cinnamon-Sperrbildschirm, das sagt, was es
 gerade tut.
